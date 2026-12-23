@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DxT Servicios: artículos y recursos</title>
+    <link>https://dxtservicios.es/</link>
+    <atom:link href="https://dxtservicios.es/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>Diseñamos y gestionamos actividades deportivas, escuelas de vacaciones, extraescolares, programas de bienestar, comedores y gestión de instalaciones para colegios, ayuntamientos, asociaciones y familias.</description>
+    <language>es-ES</language>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Deporte para niños: qué actividad elegir según la edad</title>
+      <link>https://dxtservicios.es/blog/actividad-deportiva-segun-la-edad</link>
+      <guid isPermaLink="true">https://dxtservicios.es/blog/actividad-deportiva-segun-la-edad</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Qué tipo de actividad deportiva encaja en cada etapa, de los 3 años a la adolescencia, y qué señales indican que conviene replantearla.</description>
+    </item>
+    <item>
+      <title>Hábitos saludables que se aprenden en el comedor escolar</title>
+      <link>https://dxtservicios.es/blog/habitos-saludables-comedor-escolar</link>
+      <guid isPermaLink="true">https://dxtservicios.es/blog/habitos-saludables-comedor-escolar</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>El mediodía en el comedor escolar también sirve para aprender autonomía y convivencia. Cómo se organiza y cómo acompañarlo desde el centro y desde casa.</description>
+    </item>
+    <item>
+      <title>Escuela de verano: qué mirar antes de elegir</title>
+      <link>https://dxtservicios.es/blog/que-mirar-en-una-escuela-de-vacaciones</link>
+      <guid isPermaLink="true">https://dxtservicios.es/blog/que-mirar-en-una-escuela-de-vacaciones</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Ratios, programación, equipo, comunicación y seguridad: lo que conviene preguntar antes de elegir escuela de verano, más allá del horario y el precio.</description>
+    </item>
+    <item>
+      <title>Calendario escolar 2026-2027 en la Comunitat Valenciana</title>
+      <link>https://dxtservicios.es/recursos/calendario-escolar-comunitat-valenciana</link>
+      <guid isPermaLink="true">https://dxtservicios.es/recursos/calendario-escolar-comunitat-valenciana</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Inicio y fin de curso, vacaciones de Navidad y Pascua y festivos sin clase del curso 2026-2027 en la Comunitat Valenciana, según el DOGV.</description>
+    </item>
+  </channel>
+</rss>

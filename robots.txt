@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+# La entrada del personal se enlaza desde todas las páginas: los buscadores tienen que
+# poder leerla para ver su «noindex» y no listarla. El resto del área interna, bloqueado.
+Allow: /personal/login
+Disallow: /personal/
+
+Sitemap: https://dxtservicios.es/sitemap.xml
