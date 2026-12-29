@@ -1,0 +1,1 @@
+import{h as e}from"./chunk-FJYW2LMB.js";var a={};function r(i){return e(this,null,function*(){return a[i]||(i==="va"?a.va=(yield import("./chunk-L7LQEAMZ.js")).AMPLIADO_VA:i==="en"?a.en=(yield import("./chunk-PMOI43Q4.js")).AMPLIADO_EN:a.es=(yield import("./chunk-SXCEYRGT.js")).AMPLIADO_ES),!0})}function t(i,o){return i?a[o]?.[i]:void 0}export{r as a,t as b};

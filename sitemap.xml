@@ -3,81 +3,553 @@
   <url>
     <loc>https://dxtservicios.es/</loc>
     <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/ampas-y-colegios</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/ampas-y-colegios"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/ampa-i-collegis"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/parents-associations-and-schools"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/ampas-y-colegios"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/asociaciones</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/asociaciones"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/associacions"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/associations-and-clubs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/asociaciones"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/ayuntamientos</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/ayuntamientos"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/ajuntaments"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/town-councils"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/ayuntamientos"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/blog</loc>
     <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/blog/actividad-deportiva-segun-la-edad</loc>
     <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog/actividad-deportiva-segun-la-edad"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog/activitat-esportiva-segons-l-edat"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog/sport-for-children-by-age"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog/actividad-deportiva-segun-la-edad"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/blog/familias</loc>
     <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog/familias"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog/families"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog/families"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog/familias"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/blog/habitos-saludables-comedor-escolar</loc>
     <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog/habitos-saludables-comedor-escolar"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog/habits-saludables-menjador-escolar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog/healthy-habits-school-canteen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog/habitos-saludables-comedor-escolar"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/blog/que-mirar-en-una-escuela-de-vacaciones</loc>
     <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog/que-mirar-en-una-escuela-de-vacaciones"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog/que-mirar-en-una-escola-de-vacances"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog/how-to-choose-a-summer-camp"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog/que-mirar-en-una-escuela-de-vacaciones"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/contacto</loc>
     <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/contacto"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/contacte"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/contacto"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/associations-and-clubs</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/asociaciones"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/associacions"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/associations-and-clubs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/asociaciones"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/blog</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/blog/families</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog/familias"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog/families"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog/families"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog/familias"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/blog/healthy-habits-school-canteen</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog/habitos-saludables-comedor-escolar"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog/habits-saludables-menjador-escolar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog/healthy-habits-school-canteen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog/habitos-saludables-comedor-escolar"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/blog/how-to-choose-a-summer-camp</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog/que-mirar-en-una-escuela-de-vacaciones"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog/que-mirar-en-una-escola-de-vacances"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog/how-to-choose-a-summer-camp"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog/que-mirar-en-una-escuela-de-vacaciones"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/blog/sport-for-children-by-age</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog/actividad-deportiva-segun-la-edad"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog/activitat-esportiva-segons-l-edat"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog/sport-for-children-by-age"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog/actividad-deportiva-segun-la-edad"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/contact</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/contacto"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/contacte"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/contacto"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/parents-associations-and-schools</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/ampas-y-colegios"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/ampa-i-collegis"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/parents-associations-and-schools"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/ampas-y-colegios"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/resources</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/recursos"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/recursos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/resources"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/recursos"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/resources/school-calendar-valencian-community</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/recursos/calendario-escolar-comunitat-valenciana"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/recursos/calendari-escolar-comunitat-valenciana"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/resources/school-calendar-valencian-community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/recursos/calendario-escolar-comunitat-valenciana"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/services</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/services/activities-for-older-people</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/actividades-para-mayores"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/activitats-per-a-majors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/activities-for-older-people"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/actividades-para-mayores"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/services/after-school-activities</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/actividades-extraescolares"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/activitats-extraescolars"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/after-school-activities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/actividades-extraescolares"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/services/before-school-club</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/escuela-matinera"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/escola-matinera"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/before-school-club"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/escuela-matinera"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/services/educational-workshops</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/talleres-educativos"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/tallers-educatius"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/educational-workshops"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/talleres-educativos"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/services/holiday-camps</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/escuelas-de-vacaciones"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/escoles-de-vacances"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/holiday-camps"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/escuelas-de-vacaciones"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/services/school-lunchtime-supervision</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/comedores-escolares"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/menjadors-escolars"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/school-lunchtime-supervision"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/comedores-escolares"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/services/sports-activities</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/actividades-deportivas"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/activitats-esportives"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/sports-activities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/actividades-deportivas"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/services/sports-management</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/gestion-deportiva"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/gestio-esportiva"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/sports-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/gestion-deportiva"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/services/tailor-made-programmes</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/programas-a-medida"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/programes-a-mida"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/tailor-made-programmes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/programas-a-medida"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/services/yoga-and-wellbeing</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/yoga-y-bienestar"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/ioga-i-benestar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/yoga-and-wellbeing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/yoga-y-bienestar"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/en/town-councils</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/ayuntamientos"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/ajuntaments"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/town-councils"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/ayuntamientos"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/recursos</loc>
     <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/recursos"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/recursos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/resources"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/recursos"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/recursos/calendario-escolar-comunitat-valenciana</loc>
     <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/recursos/calendario-escolar-comunitat-valenciana"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/recursos/calendari-escolar-comunitat-valenciana"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/resources/school-calendar-valencian-community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/recursos/calendario-escolar-comunitat-valenciana"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/servicios</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/servicios/actividades-deportivas</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/actividades-deportivas"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/activitats-esportives"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/sports-activities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/actividades-deportivas"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/servicios/actividades-extraescolares</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/actividades-extraescolares"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/activitats-extraescolars"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/after-school-activities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/actividades-extraescolares"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/servicios/actividades-para-mayores</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/actividades-para-mayores"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/activitats-per-a-majors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/activities-for-older-people"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/actividades-para-mayores"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/servicios/comedores-escolares</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/comedores-escolares"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/menjadors-escolars"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/school-lunchtime-supervision"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/comedores-escolares"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/servicios/escuela-matinera</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/escuela-matinera"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/escola-matinera"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/before-school-club"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/escuela-matinera"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/servicios/escuelas-de-vacaciones</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/escuelas-de-vacaciones"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/escoles-de-vacances"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/holiday-camps"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/escuelas-de-vacaciones"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/servicios/gestion-deportiva</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/gestion-deportiva"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/gestio-esportiva"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/sports-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/gestion-deportiva"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/servicios/programas-a-medida</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/programas-a-medida"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/programes-a-mida"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/tailor-made-programmes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/programas-a-medida"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/servicios/talleres-educativos</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/talleres-educativos"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/tallers-educatius"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/educational-workshops"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/talleres-educativos"/>
   </url>
   <url>
     <loc>https://dxtservicios.es/servicios/yoga-y-bienestar</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/yoga-y-bienestar"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/ioga-i-benestar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/yoga-and-wellbeing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/yoga-y-bienestar"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/ajuntaments</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/ayuntamientos"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/ajuntaments"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/town-councils"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/ayuntamientos"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/ampa-i-collegis</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/ampas-y-colegios"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/ampa-i-collegis"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/parents-associations-and-schools"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/ampas-y-colegios"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/associacions</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/asociaciones"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/associacions"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/associations-and-clubs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/asociaciones"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/blog</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/blog/activitat-esportiva-segons-l-edat</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog/actividad-deportiva-segun-la-edad"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog/activitat-esportiva-segons-l-edat"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog/sport-for-children-by-age"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog/actividad-deportiva-segun-la-edad"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/blog/families</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog/familias"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog/families"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog/families"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog/familias"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/blog/habits-saludables-menjador-escolar</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog/habitos-saludables-comedor-escolar"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog/habits-saludables-menjador-escolar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog/healthy-habits-school-canteen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog/habitos-saludables-comedor-escolar"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/blog/que-mirar-en-una-escola-de-vacances</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/blog/que-mirar-en-una-escuela-de-vacaciones"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/blog/que-mirar-en-una-escola-de-vacances"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/blog/how-to-choose-a-summer-camp"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/blog/que-mirar-en-una-escuela-de-vacaciones"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/contacte</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/contacto"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/contacte"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/contacto"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/recursos</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/recursos"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/recursos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/resources"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/recursos"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/recursos/calendari-escolar-comunitat-valenciana</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/recursos/calendario-escolar-comunitat-valenciana"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/recursos/calendari-escolar-comunitat-valenciana"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/resources/school-calendar-valencian-community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/recursos/calendario-escolar-comunitat-valenciana"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/serveis</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/serveis/activitats-esportives</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/actividades-deportivas"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/activitats-esportives"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/sports-activities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/actividades-deportivas"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/serveis/activitats-extraescolars</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/actividades-extraescolares"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/activitats-extraescolars"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/after-school-activities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/actividades-extraescolares"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/serveis/activitats-per-a-majors</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/actividades-para-mayores"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/activitats-per-a-majors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/activities-for-older-people"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/actividades-para-mayores"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/serveis/escola-matinera</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/escuela-matinera"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/escola-matinera"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/before-school-club"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/escuela-matinera"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/serveis/escoles-de-vacances</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/escuelas-de-vacaciones"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/escoles-de-vacances"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/holiday-camps"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/escuelas-de-vacaciones"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/serveis/gestio-esportiva</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/gestion-deportiva"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/gestio-esportiva"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/sports-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/gestion-deportiva"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/serveis/ioga-i-benestar</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/yoga-y-bienestar"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/ioga-i-benestar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/yoga-and-wellbeing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/yoga-y-bienestar"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/serveis/menjadors-escolars</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/comedores-escolares"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/menjadors-escolars"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/school-lunchtime-supervision"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/comedores-escolares"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/serveis/programes-a-mida</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/programas-a-medida"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/programes-a-mida"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/tailor-made-programmes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/programas-a-medida"/>
+  </url>
+  <url>
+    <loc>https://dxtservicios.es/va/serveis/tallers-educatius</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://dxtservicios.es/servicios/talleres-educativos"/>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://dxtservicios.es/va/serveis/tallers-educatius"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dxtservicios.es/en/services/educational-workshops"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dxtservicios.es/servicios/talleres-educativos"/>
   </url>
 </urlset>

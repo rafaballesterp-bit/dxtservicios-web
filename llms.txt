@@ -5,22 +5,29 @@
 Web: https://dxtservicios.es/
 
 ## Servicios
-- [Actividades deportivas](https://dxtservicios.es/servicios/actividades-deportivas): Escuelas deportivas, entrenamientos y eventos para todas las edades, con metodología propia y seguimiento individualizado. En Castellón y Valencia.
-- [Actividades extraescolares](https://dxtservicios.es/servicios/actividades-extraescolares): Programas que complementan la jornada lectiva: deporte, idiomas, robótica, arte y mucho más, dentro y fuera del centro. En Castellón y Valencia.
-- [Comedores escolares](https://dxtservicios.es/servicios/comedores-escolares): Gestión del tiempo de mediodía con monitores cualificados: hábitos saludables, juego dirigido y acompañamiento educativo. En Castellón y Valencia.
-- [Escuelas vacacionales](https://dxtservicios.es/servicios/escuelas-de-vacaciones): Escuelas de verano, Navidad y Pascua con programación temática, conciliación familiar y experiencias memorables. En Castellón y Valencia.
-- [Gestión deportiva](https://dxtservicios.es/servicios/gestion-deportiva): Dirección y coordinación integral de instalaciones, programas y equipos humanos para entidades públicas y privadas. En Castellón y Valencia.
+- [Escuelas deportivas, monitores y eventos](https://dxtservicios.es/servicios/actividades-deportivas): Escuelas deportivas, entrenamientos y eventos para todas las edades, con metodología propia y seguimiento individualizado. En Castellón y Valencia.
+- [Empresa de actividades extraescolares](https://dxtservicios.es/servicios/actividades-extraescolares): Programas que complementan la jornada lectiva: deporte, idiomas, robótica, arte y mucho más, dentro y fuera del centro. En Castellón y Valencia.
+- [Gimnasia, memoria y talleres para personas mayores](https://dxtservicios.es/servicios/actividades-para-mayores): Gimnasia suave, ejercicios de memoria, yoga y talleres para personas mayores, para ayuntamientos y asociaciones. En Castellón y Valencia.
+- [Monitores de comedor escolar y gestión del mediodía](https://dxtservicios.es/servicios/comedores-escolares): Gestión del tiempo de mediodía con monitores cualificados: hábitos saludables, juego dirigido y acompañamiento educativo. En Castellón y Valencia.
+- [Escuela matinera para colegios, AMPAs y ayuntamientos](https://dxtservicios.es/servicios/escuela-matinera): Atención de los niños y niñas desde primera hora hasta que empiezan las clases, con monitores y actividades tranquilas. En Castellón y Valencia.
+- [Escuelas de verano, Pascua y Navidad](https://dxtservicios.es/servicios/escuelas-de-vacaciones): Escuelas de verano, Navidad y Pascua con programación temática, conciliación familiar y experiencias memorables. En Castellón y Valencia.
+- [Gestión deportiva municipal y de instalaciones](https://dxtservicios.es/servicios/gestion-deportiva): Dirección y coordinación integral de instalaciones, programas y equipos humanos para entidades públicas y privadas. En Castellón y Valencia.
 - [Programas a medida](https://dxtservicios.es/servicios/programas-a-medida): Diseñamos proyectos completos adaptados a tus objetivos, presupuesto y calendario, con un único interlocutor responsable. En Castellón y Valencia.
-- [Talleres educativos](https://dxtservicios.es/servicios/talleres-educativos): Talleres temáticos diseñados a medida para colegios, ayuntamientos y asociaciones, con enfoque vivencial y participativo. En Castellón y Valencia.
+- [Talleres para colegios, ayuntamientos y asociaciones](https://dxtservicios.es/servicios/talleres-educativos): Talleres temáticos diseñados a medida para colegios, ayuntamientos y asociaciones, con enfoque vivencial y participativo. En Castellón y Valencia.
 - [Yoga y bienestar](https://dxtservicios.es/servicios/yoga-y-bienestar): Sesiones de yoga, mindfulness y actividad física saludable para promover el equilibrio físico y mental en cualquier etapa. En Castellón y Valencia.
 
 ## Más información
-- [Extraescolares y servicios para AMPAs y colegios](https://dxtservicios.es/ampas-y-colegios): Extraescolares, comedor, escuelas de vacaciones y talleres para AMPAs, AFAs y colegios de Castellón y Valencia. Pide una propuesta sin compromiso.
-- [Servicios educativos y deportivos para ayuntamientos](https://dxtservicios.es/ayuntamientos): Escuelas de verano y Pascua, deporte, extraescolares, talleres y yoga para mayores: gestión para ayuntamientos de Castellón y Valencia.
+- [Extraescolares y servicios para AMPAs y colegios](https://dxtservicios.es/ampas-y-colegios): Extraescolares, escuela matinera, comedor, escuelas de vacaciones y talleres para AMPAs, AFAs y colegios de Castellón y Valencia.
+- [Talleres y actividades para asociaciones y clubes](https://dxtservicios.es/asociaciones): Talleres, gimnasia, memoria, yoga y deporte para asociaciones de mujeres, de jubilados, vecinales y clubes de Castellón y Valencia.
+- [Servicios educativos y deportivos para ayuntamientos](https://dxtservicios.es/ayuntamientos): Escuelas de verano, escuela matinera, deporte municipal, mayores (SPAP) y talleres: gestión para ayuntamientos de Castellón y Valencia.
 - [Deporte, salud y bienestar](https://dxtservicios.es/blog): Lo que aprendemos en el día a día con colegios, ayuntamientos y familias, contado sin tecnicismos.
 - [Artículos para familias](https://dxtservicios.es/blog/familias): Escuelas de vacaciones, extraescolares, comedor y deporte: lo que conviene saber para elegir bien y acompañar a tus hijos.
 - [Recursos para monitores, docentes y familias](https://dxtservicios.es/recursos): Materiales prácticos para monitores, docentes y familias: para organizar actividades con niños y grupos y planificar el curso, listos para imprimir.
-- [Servicios deportivos, educativos y de tiempo libre](https://dxtservicios.es/servicios): Actividades deportivas, escuelas de vacaciones, extraescolares, gestión deportiva, talleres, yoga, comedores escolares y programas a medida.
+- [Servicios deportivos, educativos y de tiempo libre](https://dxtservicios.es/servicios): Deporte, escuelas de vacaciones, matinera, extraescolares, comedor, talleres, yoga, actividades para mayores y gestión deportiva.
+
+## Otros idiomas
+- [Valencià](https://dxtservicios.es/va): Activitats esportives, escoles de vacances, extraescolars, menjadors i benestar per a col·legis, ajuntaments i famílies de Castelló i València.
+- [English](https://dxtservicios.es/en): Sports, holiday camps, after-school activities, lunchtime supervision and wellbeing for schools, councils and families in Castellón and Valencia.
 
 ## Contacto
 - [Contacta con DxT Servicios](https://dxtservicios.es/contacto): Cuéntanos qué necesitas y te enviaremos una propuesta a medida, sin compromiso. Teléfono +34 652 767 686 e info@dxtservicios.es.

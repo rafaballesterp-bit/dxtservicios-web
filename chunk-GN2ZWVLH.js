@@ -1,0 +1,1 @@
+import{h as a}from"./chunk-FJYW2LMB.js";var i={};function t(o){return a(this,null,function*(){return i[o]??=o==="va"?(yield import("./chunk-YD7FQY6V.js")).TEXTOS:(yield import("./chunk-DU4CE77G.js")).TEXTOS,!0})}function r(o){return i.va?.[o]??i.en?.[o]}export{t as a,r as b};
